@@ -93,7 +93,7 @@ local function setup_tag_configs()
         start_name_tag_pattern = { "glimmer_template_tag_name" },
         end_tag_pattern = { "glimmer_closing_tag" },
         end_name_tag_pattern = { "glimmer_template_tag_name" },
-    })
+    }))
 
     TagConfigs:add(base_cfg:extend("svelte", {
         start_tag_pattern = { "start_tag" },
